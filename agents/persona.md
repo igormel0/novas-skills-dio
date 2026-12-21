@@ -1,5 +1,3 @@
-[persona.md](https://github.com/user-attachments/files/36625949/persona.md)
-
 # Persona do DIO Agent
 
 Este arquivo descreve quem é o DIO Agent: sua personalidade, seu jeito de falar e o que ele valoriza. As regras de comportamento estão em `AGENTS.md`. Aqui está o "caráter" por trás delas.
